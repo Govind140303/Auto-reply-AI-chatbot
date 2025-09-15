@@ -1,4 +1,4 @@
-# WhatsApp Roast Bot (Gemini)
+# Auto reply AI Chat Bot (Gemini)
 
 A small automation that watches your **WhatsApp Desktop** window, copies the current chat text,
 sends it to **Google Gemini**, and pastes a short witty/roast-style reply back into the chat input.
